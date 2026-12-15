@@ -53,4 +53,12 @@ Brock Warner (INIT_6)
 
 Cybersecurity educator and researcher
 
-[Allow Some Deny All](https://allowsomedenyall.com)
+### Connect and Support
+
+- [Allow Some Deny All — Blog](https://www.allowsomedenyall.com/)
+- [LinkedIn](https://www.linkedin.com/in/brock-warner/)
+- [GitHub](https://github.com/INIT6Source)
+- [Linktree — Socials and Portfolio](https://linktr.ee/brockwarner)
+- [Ko-fi — Support My Work](https://ko-fi.com/allowsomedenyall)
+
+If you find this study guide useful, consider supporting my independent cybersecurity education projects on Ko-fi.
